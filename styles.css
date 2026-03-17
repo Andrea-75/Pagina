@@ -1,0 +1,41 @@
+/* ===== ESTRUTURA GERAL ===== */
+.paginacao {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.lista-paginacao {
+    list-style: none;
+    display: inline-flex;
+    padding: 0;
+}
+
+.lista-paginacao li {
+    margin: 5px;
+}
+
+/* ===== ESTILO PADRÃO ===== */
+.lista-paginacao a {
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    color: black;
+}
+
+/* ===== PÁGINA ATIVA ===== */
+.lista-paginacao a.ativo {
+    background-color: black;
+    color: white;
+}
+
+/* ===== PAGINAÇÃO 1 (SEM HOVER) ===== */
+.sem-hover .lista-paginacao li a:hover {
+    background-color: transparent; /* não muda */
+    color: black; /* mantém cor */
+}
+
+/* ===== PAGINAÇÃO 2 (COM HOVER) ===== */
+.paginacao:not(.sem-hover) .lista-paginacao li a:hover {
+    background-color: blue;
+    color: white;
+}
